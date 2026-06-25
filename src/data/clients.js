@@ -1,0 +1,20 @@
+export const clientsData = [
+  { id: 1, name: "Transcom" },
+  { id: 2, name: "Teleperformance" },
+  { id: 3, name: "Tech Mahindra" },
+  { id: 4, name: "IGT Solutions" },
+  { id: 5, name: "Radius" },
+  { id: 6, name: "iEnergizer" },
+  { id: 7, name: "TaskUs" },
+  { id: 8, name: "Accenture" },
+  { id: 9, name: "Globiva" },
+  { id: 10, name: "Piezel" },
+  { id: 11, name: "My Money Mantra" },
+  { id: 12, name: "eClerx" },
+  { id: 13, name: "Concentrix" },
+  { id: 14, name: "Lenskart" },
+  { id: 15, name: "Scaler" },
+  { id: 16, name: "Infinity" },
+  { id: 17, name: "TELUS Digital" },
+  { id: 18, name: "Quint" }
+];
